@@ -1,0 +1,69 @@
+---
+title: Felipe Bedoya
+pagetitle: Felipe Bedoya | Bayesian Statistics at Rice University
+description: Bayesian nonparametrics, quantile regression, and high-dimensional variable selection at Rice University.
+format:
+  html:
+    minimal: true
+    template: academic.html
+    section-divs: false
+    html-math-method: plain
+---
+
+::: {.intro #about}
+::: {.bio}
+[PhD candidate · Rice University]{.kicker}
+
+# Felipe Bedoya
+
+I develop Bayesian methods that adapt to the structure of the data and scale to large problems. My work connects statistical theory, computation in R and C++, and formal proofs in Lean.
+
+I’m a PhD candidate in Statistics at Rice University, advised by Meng Li. I expect to graduate in May 2027.
+
+[Download CV](cv/Felipe_Bedoya_CV.pdf){.button} [fb31@rice.edu](mailto:fb31@rice.edu)
+:::
+
+::: {.figure}
+[![](fan.png){fig-alt="Nine fitted quantiles of a simulated series stay ordered as the spread changes."}](https://github.com/FbStatsQuant/Bayesian-Quantile-Trend-Filtering)
+
+[Fig. 01]{.kicker} Nine quantiles fitted jointly to simulated data.
+:::
+:::
+
+## Selected research {#research}
+
+::: {.paper}
+[01]{.number}
+
+::: {}
+### Large series priors for adaptive and optimal Bayesian nonparametric regression
+
+With Meng Li, I study how a regression model can learn the smoothness of an unknown function by shrinking unnecessary terms in a large series expansion.
+
+[Paper ↗](https://github.com/FbStatsQuant/Large-Prior-Official-Repo/blob/main/paper/large_series_priors.pdf) [Code and Lean proofs ↗](https://github.com/FbStatsQuant/Large-Prior-Official-Repo)
+:::
+:::
+
+::: {.paper}
+[02]{.number}
+
+::: {}
+### Bayesian quantile trend filtering
+
+How do the center and tails of a distribution change over time? I develop samplers that fit multiple quantile curves together while keeping them in order at every posterior draw.
+
+[Paper ↗](https://github.com/FbStatsQuant/Bayesian-Quantile-Trend-Filtering/blob/main/paper/main.pdf) [Code and Lean proofs ↗](https://github.com/FbStatsQuant/Bayesian-Quantile-Trend-Filtering)
+:::
+:::
+
+::: {.paper}
+[03]{.number}
+
+::: {}
+### High-dimensional Bayesian variable selection
+
+I use parallel searches over smaller groups of predictors and sequential Monte Carlo to estimate which variables belong in the full model.
+
+[Code ↗](https://github.com/FbStatsQuant/Bayesian-Variable-Selection)
+:::
+:::
