@@ -6,9 +6,9 @@
 <title>Felipe Bedoya | Bayesian Statistics at Rice University</title>
 <meta name="description" content="Bayesian nonparametrics, quantile regression, and high-dimensional variable selection at Rice University.">
 <link rel="canonical" href="https://fbstatsquant.github.io/">
-<link rel="stylesheet" href="home.css?v=7">
+<link rel="stylesheet" href="home.css?v=8">
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
 <header class="tabs">
   <nav aria-label="Main">
@@ -19,32 +19,23 @@
     <a class="out" href="https://github.com/FbStatsQuant">GitHub ↗</a>
   </nav>
 </header>
-<div class="hero">
-  <main id="main" class="intro">
+<main id="main" class="hero">
+  <div class="intro">
     <h1>Felipe Bedoya</h1>
     <p class="lead">I build Bayesian methods, prove that they work, and then make a computer check my&nbsp;proofs.<sup><a href="#note" aria-label="Footnote 1">1</a></sup></p>
     <p>I started in economics, moved to math, and ended up in Bayesian statistics. Now I’m finishing my PhD at Rice, working with Meng Li. Most of my time goes into theory, writing samplers in R and C++, and arguing with Lean.</p>
     <p class="actions"><a class="button" href="cv/Felipe_Bedoya_CV.pdf">Download CV</a> <a href="mailto:fb31@rice.edu">fb31@rice.edu</a></p>
     <p class="note" id="note" tabindex="-1"><sup>1</sup> The main theorems in two of my papers are formally verified in Lean&nbsp;4: <a href="https://github.com/FbStatsQuant/Large-Prior-Official-Repo/tree/main/lean">large series priors</a> and <a href="https://github.com/FbStatsQuant/Bayesian-Quantile-Trend-Filtering/tree/main/lean">quantile trend filtering</a>.</p>
-  </main>
-  <figure class="stage">
-    <div class="slot">
-    <img class="portrait" src="img/felipe-rice.jpg" width="1030" height="1400" alt="Felipe Bedoya in a dark suit in front of Maxfield Hall at Rice University, with its brick tower rising behind.">
-      <div class="play" hidden>
-        <p class="hint">Drag any curve into its neighbor.</p>
-        <svg class="curves" role="group" aria-label="Seven quantile curves that can be dragged but never cross"></svg>
-        <p class="score"></p>
-      </div>
-    </div>
-    <figcaption>
-      <button class="dare" type="button" hidden><svg viewBox="0 0 28 18" aria-hidden="true"><path d="M1 6C7 0 11 1 15 4s8 3 12-1M1 11c6-5 10-4 14-2s8 3 12 0M1 16c6-3 10-3 14-1s8 2 12 0"/></svg><span>Can you make the quantiles cross?</span></button>
-      <div class="after" hidden>
-        <p>Just an illustration. In the paper, the curves are fitted together so they stay in order.</p>
-        <p class="links"><button class="back" type="button">Back to the photo</button> <a href="https://github.com/FbStatsQuant/Bayesian-Quantile-Trend-Filtering">See the real thing</a></p>
-      </div>
-    </figcaption>
-  </figure>
-</div>
-<script src="quantiles.js?v=1" defer></script>
+  </div>
+  <img class="portrait" src="img/felipe-rice.jpg" width="1030" height="1400" alt="Felipe Bedoya in a dark suit in front of Maxfield Hall at Rice University, with its brick tower rising behind.">
+  <section class="work" aria-labelledby="work">
+    <h2 id="work">What I’m working on</h2>
+    <ul>
+      <li><a href="research.html#series">Large series priors for Bayesian regression</a> with Meng&nbsp;Li</li>
+      <li><a href="research.html#quantiles">Bayesian quantile trend filtering</a> with Eric&nbsp;C.&nbsp;Chi and Meng&nbsp;Li</li>
+      <li><a href="research.html#selection">High-dimensional variable selection</a> in progress</li>
+    </ul>
+  </section>
+</main>
 </body>
 </html>
