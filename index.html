@@ -6,77 +6,27 @@
 <title>Felipe Bedoya | Bayesian Statistics at Rice University</title>
 <meta name="description" content="Bayesian nonparametrics, quantile regression, and high-dimensional variable selection at Rice University.">
 <link rel="canonical" href="https://fbstatsquant.github.io/">
-<link rel="stylesheet" href="home.css?v=5">
+<link rel="stylesheet" href="home.css?v=6">
 </head>
 <body>
-<a class="skip" href="#research">Skip to research</a>
-
+<a class="skip" href="#main">Skip to content</a>
+<header class="tabs">
+  <nav aria-label="Main">
+    <a href="index.html" aria-current="page">Home</a>
+    <a href="research.html">Research</a>
+    <a href="about.html">About</a>
+    <a href="cv.html">CV</a>
+    <a class="out" href="https://github.com/FbStatsQuant">GitHub ↗</a>
+  </nav>
+</header>
 <div class="hero">
-  <header>
-    <nav aria-label="Main">
-      <a href="#research">Research</a>
-      <a href="#about">About</a>
-      <a href="cv/Felipe_Bedoya_CV.pdf">CV</a>
-      <a href="https://github.com/FbStatsQuant">GitHub</a>
-    </nav>
-  </header>
-  <div class="intro">
+  <main id="main" class="intro">
     <h1>Felipe Bedoya</h1>
     <p class="lead">I build Bayesian methods, prove that they work, and then make a computer check my proofs.</p>
     <p>I started in economics, moved to math, and ended up in Bayesian statistics. Now I’m finishing my PhD at Rice, working with Meng Li. Most of my time goes into theory, writing samplers in R and C++, and arguing with Lean.</p>
     <p class="actions"><a class="button" href="cv/Felipe_Bedoya_CV.pdf">Download CV</a> <a href="mailto:fb31@rice.edu">fb31@rice.edu</a></p>
-  </div>
+  </main>
   <img class="portrait" src="img/felipe-rice.jpg" width="1030" height="1400" alt="Felipe Bedoya in a dark suit in front of Maxfield Hall at Rice University, with its brick tower rising behind.">
 </div>
-
-<main>
-  <section id="research" class="research">
-    <h2>Research</h2>
-
-    <article>
-      <h3>Large series priors for adaptive and optimal Bayesian nonparametric regression</h3>
-      <div>
-        <p class="by">With Meng Li. Submitted.</p>
-        <p>How a regression model can learn the smoothness of an unknown function by shrinking unnecessary terms in a large series expansion.</p>
-        <p class="links"><a href="https://github.com/FbStatsQuant/Large-Prior-Official-Repo/blob/main/paper/large_series_priors.pdf">Paper</a> <a href="https://github.com/FbStatsQuant/Large-Prior-Official-Repo">Code and Lean proofs</a></p>
-      </div>
-    </article>
-
-    <article>
-      <h3>Bayesian quantile trend filtering via proximal mappings</h3>
-      <div>
-        <p class="by">With Eric C. Chi and Meng Li. Submitted.</p>
-        <p>How the center and tails of a distribution change over time. The samplers fit several quantile curves together and keep them in order at every posterior draw.</p>
-        <p class="links"><a href="https://github.com/FbStatsQuant/Bayesian-Quantile-Trend-Filtering/blob/main/paper/main.pdf">Paper</a> <a href="https://github.com/FbStatsQuant/Bayesian-Quantile-Trend-Filtering">Code and Lean proofs</a></p>
-      </div>
-    </article>
-
-    <article>
-      <h3>High-dimensional Bayesian variable selection</h3>
-      <div>
-        <p class="by">In progress.</p>
-        <p>Parallel searches over smaller groups of predictors, combined with sequential Monte Carlo, to estimate which variables belong in the full model.</p>
-      </div>
-    </article>
-  </section>
-
-  <section id="about" class="sky">
-    <div class="sky-text">
-      <div>
-        <h2>From Bogotá to&nbsp;Houston</h2>
-        <p>My first research project was about biofuels and food prices in Colombia. Then came a math degree and a lot of finance: portfolio models that don’t assume everything is normal, and copulas for stock indexes. I chose statistics because it gave me both sides: the formal theory of math and endless places to apply it. So I came to Rice for a PhD.</p>
-        <p class="links"><a href="mailto:fb31@rice.edu">Email</a> <a href="https://www.linkedin.com/in/felipe-bedoya-7a7426233">LinkedIn</a> <a href="https://github.com/FbStatsQuant">GitHub</a></p>
-      </div>
-      <dl>
-        <div><dt>PhD, Statistics</dt><dd>Rice University, expected May 2027</dd></div>
-        <div><dt>MA, Statistics</dt><dd>Rice University</dd></div>
-        <div><dt>MSc, Applied Mathematics</dt><dd>Universidad Sergio Arboleda</dd></div>
-        <div><dt>BSc, Mathematics</dt><dd>Universidad Sergio Arboleda</dd></div>
-        <div><dt>BSc, Economics</dt><dd>Colombian School of Engineering</dd></div>
-      </dl>
-    </div>
-    <img src="img/rice-quad.jpg" width="1442" height="694" alt="The academic quad at Rice University under a clear blue sky.">
-  </section>
-</main>
 </body>
 </html>
