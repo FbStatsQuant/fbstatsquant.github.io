@@ -4,9 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My work on Lean | Felipe Bedoya</title>
-<meta name="description" content="Felipe Bedoya’s work on formal proofs in Lean.">
+<meta name="description" content="BNP Lean, a library of computer-checked proofs for Bayesian nonparametrics by Felipe Bedoya and Meng Li, and the Lean proofs behind two papers.">
 <link rel="canonical" href="https://fbstatsquant.github.io/lean.html">
-<link rel="stylesheet" href="home.css?v=14">
+<link rel="preload" href="fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home.css?v=15">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -21,9 +23,87 @@
     <a class="out" href="https://github.com/FbStatsQuant">GitHub ↗</a>
   </nav>
 </header>
-<main id="main" class="head">
+<main id="main" class="lean">
   <h1>My work on Lean</h1>
-  <p class="soon">Coming soon.</p>
+  <p class="lead">Lean is a programming language for writing math proofs, and the computer checks every single step. You find out fast how much work hides behind the words “it is easy to see.”</p>
+
+  <section>
+    <h2>BNP Lean <span>public soon</span></h2>
+    <div class="pair">
+      <div>
+        <p>Meng Li and I are building an open-source library of checked proofs for Bayesian nonparametrics.</p>
+        <p>In this part of statistics, the unknown can be a whole curve or a whole distribution instead of a few numbers. Much of the theory comes back to one question: as you collect more data, do you get close to the truth, and how fast?</p>
+        <p>Now say you want to prove one of these results in Lean. Many areas of statistics have very little written in it, so you can spend a long time proving things every statistician already knows before you even get to your own theorem. BNP Lean is there so you can skip that part.</p>
+      </div>
+      <div>
+        <dl class="count">
+          <div><dt>135</dt><dd>papers with results in the library, plus parts of Ghosal and van der Vaart’s book</dd></div>
+          <div><dt>600</dt><dd>numbered results, more or less</dd></div>
+          <div><dt>1,800+</dt><dd>smaller results that hold them up</dd></div>
+        </dl>
+        <p class="small">Counted in December 2026. Every result counted here is fully proved, with no gaps and no extra axioms.</p>
+      </div>
+    </div>
+
+    <div class="pair">
+      <figure>
+        <!-- The BNP Lean video replaces this drawing when it is ready. -->
+        <div class="hills" role="img" aria-label="Two hills, one for a theorem about wrong models and one for a theorem about log-concave densities. The paths up both hills start from the same lemma.">
+          <svg viewBox="0 0 720 405" aria-hidden="true">
+            <path d="M0 300C70 285 120 120 205 112C290 120 330 262 420 292L420 405L0 405Z" fill="#b9cfe3"/>
+            <path d="M285 310C370 285 430 168 520 160C605 168 640 262 720 288L720 405L285 405Z" fill="#a3bfd9"/>
+            <path d="M0 330C150 296 250 322 360 326C480 330 600 304 720 326L720 405L0 405Z" fill="#8fb0cf"/>
+            <path d="M360 350C330 300 190 318 176 262C166 214 232 200 205 114" class="path"/>
+            <path d="M360 350C392 306 566 322 560 268C555 226 494 214 520 162" class="path"/>
+            <path d="M205 112V74l30 11-30 11M520 160V122l30 11-30 11" class="flag"/>
+            <circle cx="360" cy="350" r="10" fill="#97401f" stroke="#edf3f9" stroke-width="3"/>
+          </svg>
+          <span style="left:28.5%;top:6%">When the model is wrong</span>
+          <span style="left:72.2%;top:18%">Log-concave densities</span>
+          <span style="left:50%;top:90%">The same small fact</span>
+        </div>
+        <figcaption>Each hill is a theorem. Both paths start from the same lemma.</figcaption>
+      </figure>
+      <div>
+        <h3>Prove it once</h3>
+        <p>Take the Hellinger distance, a way to measure how far apart two distributions are. Its triangle inequality is a small fact, but proofs about very different problems need it. One is about what happens when your model is wrong. Another is about log-concave densities.</p>
+        <p>In the library that fact is proved once, and both of them use it.</p>
+        <p>You can do the same with your own theorem. Take the proof apart, look up the pieces, copy the closest ones and adapt them. That leaves you more time for the part that’s new.</p>
+      </div>
+    </div>
+
+    <h3>Some of the theorems in it</h3>
+    <dl class="theorems">
+      <div><dt>Posterior consistency</dt><dd>With more and more data, the posterior piles up around the truth.</dd><dd class="cite">Schwartz (1965); Barron, Schervish and Wasserman (1999)</dd></div>
+      <div><dt>Contraction rates</dt><dd>How fast that happens.</dd><dd class="cite">Ghosal, Ghosh and van der Vaart (2000)</dd></div>
+      <div><dt>Gaussian process priors</dt><dd>How fast it happens when the prior draws its curves from a Gaussian process.</dd><dd class="cite">van der Vaart and van Zanten (2008)</dd></div>
+      <div><dt>Bernstein–von Mises</dt><dd>The posterior starts to look like a bell curve, even when the model is wrong.</dd><dd class="cite">Kleijn and van der Vaart (2012)</dd></div>
+      <div><dt>Dirichlet processes</dt><dd>Random distributions, and how to build one by breaking a stick.</dd><dd class="cite">Ferguson (1973); Sethuraman (1994)</dd></div>
+      <div><dt>The horseshoe</dt><dd>How well you can recover a signal that is mostly zeros.</dd><dd class="cite">van der Pas, Kleijn and van der Vaart (2014)</dd></div>
+    </dl>
+    <div class="after">
+      <p>It all sits on top of Mathlib, Lean’s main math library. I direct AI agents that write and review much of the Lean code. Lean checks every proof, no matter who wrote it.</p>
+      <p>If you’d like to add something of yours, <a href="mailto:fb31@rice.edu">write to me</a>.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>My own papers</h2>
+    <div class="pair even">
+      <div>
+        <h3>Large series priors</h3>
+        <p class="by">With Meng Li</p>
+        <p>The main contraction theorem, the adaptive rates that follow from it, and the sparse approximation lemmas are all checked in Lean. The classical approximation results go in as stated assumptions.</p>
+        <p class="links"><a href="https://github.com/FbStatsQuant/Large-Prior-Official-Repo/tree/main/lean">Lean proofs</a></p>
+      </div>
+      <div>
+        <h3>Bayesian quantile trend filtering</h3>
+        <p class="by">With Eric C. Chi and Meng Li</p>
+        <p>Two theorems are checked in Lean: the contraction rate for one quantile, and the same rate for several quantiles fitted together and kept in order.</p>
+        <p class="links"><a href="https://github.com/FbStatsQuant/Bayesian-Quantile-Trend-Filtering/tree/main/lean">Lean proofs</a></p>
+      </div>
+    </div>
+  </section>
 </main>
 </body>
 </html>

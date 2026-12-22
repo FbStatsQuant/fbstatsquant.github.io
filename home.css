@@ -107,6 +107,38 @@ dd { color:var(--soft) }
 .more h4 span { font:400 1rem/1.6 "Instrument Sans",system-ui,sans-serif; color:var(--soft) }
 .more h4 + p { margin-top:4px }
 
+/* My work on Lean: BNP Lean first, then the proofs for the two papers. */
+.lean { padding:clamp(28px,4.2vh,56px) var(--side) clamp(56px,7vw,100px) }
+.lean h1 { font-size:clamp(2.8rem,4.6vw,5rem) }
+.lean .lead { font:400 clamp(1.35rem,2vw,1.95rem)/1.32 var(--serif); max-width:60ch; text-wrap:balance; margin-top:clamp(18px,2.8vh,28px) }
+.lean section { margin-top:clamp(40px,5vw,68px) }
+.lean h2 { font-size:clamp(2rem,3vw,2.8rem); padding-bottom:10px; border-bottom:2px solid var(--brick); margin-bottom:24px }
+.lean h2 span { font:400 1.0625rem/1 "Instrument Sans",system-ui,sans-serif; letter-spacing:0; color:var(--brick); margin-left:.5em }
+.lean h3 { font-size:1.6rem }
+.pair { display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:clamp(32px,5.6vw,80px) }
+.pair.even { grid-template-columns:minmax(0,1fr) minmax(0,1fr) }
+.pair + .pair { margin-top:clamp(36px,4.4vw,60px); align-items:center }
+.pair p { max-width:62ch }
+.pair p + p,.pair h3 + p,.after p + p { margin-top:14px }
+.pair .by { color:var(--soft); margin-top:4px }
+.count dt { font-size:2.4rem; line-height:1; letter-spacing:-.02em; color:var(--sky) }
+.count > div { display:grid; grid-template-columns:7.2rem 1fr; gap:18px; align-items:center; padding:14px 0 }
+.small { font-size:1rem; color:var(--soft); border-top:1px solid var(--rule); padding-top:12px }
+.hills { position:relative }
+.hills svg { display:block; width:100%; height:auto }
+.path { fill:none; stroke:var(--pale); stroke-width:4; stroke-linecap:round; stroke-dasharray:1 10 }
+.flag { fill:var(--brick); stroke:var(--brick); stroke-width:3; stroke-linejoin:round }
+.hills span { position:absolute; transform:translateX(-50%); white-space:nowrap; font-weight:600; font-size:1rem; line-height:1.2 }
+figcaption { margin-top:12px; font-size:1rem; color:var(--soft) }
+.lean section > h3 { margin-top:clamp(36px,4.4vw,60px) }
+.theorems { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:clamp(28px,3.4vw,48px); margin-top:14px }
+.theorems > div,.theorems > div:first-child { padding:14px 0 18px; border-top:1px solid var(--rule) }
+.theorems dd { color:var(--ink) }
+.theorems .cite { font-size:.9375rem; line-height:1.45; color:var(--soft); margin-top:4px }
+.after { margin-top:18px }
+.after p { max-width:72ch }
+@media (max-width:1000px) { .theorems { grid-template-columns:repeat(2,minmax(0,1fr)) } }
+
 /* six tabs: the two long names shorten to Lean and AI when they stop fitting */
 @media (max-width:1100px) { nav .full { display:none } }
 @media (max-width:820px) {
@@ -127,5 +159,8 @@ dd { color:var(--soft) }
   nav .out { margin-right:0 }
   .about h1 { font-size:clamp(1.7rem,7.4vw,2.6rem) }
   .quad { aspect-ratio:3/2; object-position:34% 50% }
+  .pair,.pair.even { grid-template-columns:minmax(0,1fr) }
+  .hills span { font-size:.875rem }
 }
+@media (max-width:560px) { .theorems { grid-template-columns:minmax(0,1fr) } }
 @media (max-width:620px) { nav .out { display:none } }
