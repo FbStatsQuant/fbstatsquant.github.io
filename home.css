@@ -4,7 +4,7 @@
 /* Colors are taken from the two photos: suit, brick, and the sky over the quad. */
 :root {
   --ink:#12161c; --soft:#4b535e; --line:#d9dde2; --brick:#97401f;
-  --sky-high:#1d4c8f; --sky:#2d65af;
+  --sky-pale:#e2ecf7; --sky-high:#1d4c8f; --sky:#2d65af;
   --gutter:clamp(22px,4.5vw,72px);
   --serif:"STIX Two Text",Georgia,serif;
   color-scheme:light;
@@ -23,23 +23,23 @@ a:hover { text-decoration-thickness:2px }
 .skip { position:absolute; left:-999px }
 .skip:focus { left:12px; top:12px; z-index:2; background:#fff; padding:8px 14px }
 
-/* Opening: the name lines up with the top of the photo, the buttons with its bottom. */
-.hero { display:grid; grid-template:auto 1fr / minmax(0,1fr) auto; column-gap:clamp(36px,5vw,96px); align-items:center; min-height:min(100svh,1100px); padding:0 var(--gutter) clamp(28px,5vh,56px) }
+/* Opening: one compact text block beside the photo, on a pale tint of the photo's sky.
+   Side padding matches the 1500px sections below so all left edges line up. */
+.hero { display:grid; grid-template:auto 1fr / minmax(0,1fr) auto; column-gap:clamp(36px,5vw,96px); align-items:center; background:var(--sky-pale); padding:0 max(var(--gutter),calc((100% - 1500px)/2 + var(--gutter))) clamp(40px,7vh,80px) }
 .hero header { grid-column:1 / -1; padding:30px 0 clamp(18px,3vh,32px) }
 nav { display:flex; flex-wrap:wrap; gap:6px 28px }
 nav a { color:var(--ink); text-decoration:none; padding:4px 0 }
 nav a:hover { text-decoration:underline }
-.intro { align-self:stretch; display:flex; flex-direction:column; max-height:860px; margin:auto 0; min-height:clamp(460px,74svh,860px) }
 .intro p { max-width:54ch; color:var(--soft); font-size:clamp(1.0625rem,1.2vw,1.3rem); margin-top:clamp(14px,2vh,22px) }
-h1 { font-size:clamp(3.2rem,5.5vw,6.6rem); line-height:1; letter-spacing:-.03em; margin:-.1em 0 0 -.04em }
-.intro .lead { font:400 clamp(1.4rem,2.35vw,2.7rem)/1.28 var(--serif); color:var(--ink); max-width:36ch; text-wrap:balance; margin-top:auto; padding-top:24px }
-.intro .actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px 24px; margin-top:auto; padding-top:24px }
+h1 { font-size:clamp(3.2rem,5.5vw,6.6rem); line-height:1; letter-spacing:-.03em; margin:0 0 0 -.04em }
+.intro .lead { font:400 clamp(1.4rem,2.35vw,2.7rem)/1.28 var(--serif); color:var(--ink); max-width:36ch; text-wrap:balance; margin-top:clamp(18px,2.8vh,30px) }
+.intro .actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px 24px; margin-top:clamp(24px,3.6vh,38px) }
 .button { background:var(--ink); color:#fff; text-decoration:none; padding:11px 20px }
 .button:hover { background:var(--brick) }
-.portrait { height:clamp(460px,74svh,860px); width:auto; aspect-ratio:1030/1400; max-width:38vw; object-fit:cover; object-position:50% 20% }
+.portrait { height:clamp(430px,68svh,800px); width:auto; aspect-ratio:1030/1400; max-width:38vw; object-fit:cover; object-position:50% 20% }
 
 /* Research */
-.research { padding:clamp(72px,10vw,150px) var(--gutter) clamp(72px,9vw,130px); max-width:1500px; margin:auto }
+.research { padding:clamp(56px,5vw,88px) var(--gutter) clamp(72px,9vw,130px); max-width:1500px; margin:auto }
 h2 { font-size:clamp(2.3rem,4vw,3.8rem); line-height:1.04; letter-spacing:-.025em }
 article { display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:clamp(28px,4.5vw,72px); align-items:start; border-top:1px solid var(--line); padding:34px 0 clamp(40px,4.5vw,64px) }
 h2 + article { margin-top:clamp(36px,4.5vw,64px) }
@@ -64,9 +64,7 @@ dt { font:400 1.25rem/1.3 var(--serif) }
   .hero { display:flex; flex-direction:column; align-items:stretch; min-height:0; padding:0 }
   .hero header { padding:16px var(--gutter) }
   .portrait { order:1; width:100%; max-width:none; height:auto; aspect-ratio:4/5; object-position:50% 0 }
-  .intro { order:2; min-height:0; max-height:none; margin:0; padding:28px var(--gutter) 32px }
-  .intro .lead { margin-top:0 }
-  .intro .actions { margin-top:0 }
+  .intro { order:2; padding:28px var(--gutter) 44px }
   h1 { font-size:clamp(2.6rem,13.4vw,5rem); margin-top:0 }
   article,.sky-text { grid-template-columns:minmax(0,1fr) }
   article { gap:10px; padding:26px 0 36px }
