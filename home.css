@@ -58,23 +58,34 @@ h1 { font-family:var(--serif); font-size:clamp(3.2rem,5.35vw,5.6rem); line-heigh
 
 /* Inner pages: title, then the content, all on the same pale blue. */
 .head { padding:clamp(28px,4.2vh,56px) var(--side) clamp(8px,1.4vw,20px) }
-.head p { margin-top:24px }
 .head h1 { font-size:clamp(2.8rem,4.6vw,5rem) }
 h2 { font-size:clamp(1.55rem,2.3vw,2.2rem); line-height:1.18; letter-spacing:-.015em }
 .links { display:flex; flex-wrap:wrap; gap:6px 24px }
 
-.research,.cv { padding:clamp(20px,2.5vw,40px) var(--side) clamp(64px,7vw,110px) }
-article,.cv section { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:clamp(28px,4.5vw,72px); padding:clamp(32px,3.4vw,52px) 0 }
-article + article,.cv section + section { border-top:1px solid var(--rule) }
+.research { padding:clamp(20px,2.5vw,40px) var(--side) clamp(64px,7vw,110px) }
+article { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,6fr); gap:clamp(28px,4.5vw,72px); padding:clamp(32px,3.4vw,52px) 0 }
+article + article { border-top:1px solid var(--rule) }
 article h2 { max-width:26ch }
 article p { margin-top:12px; color:var(--soft); max-width:58ch }
 article .by { color:var(--ink); margin-top:4px }
 
-.cv section { grid-template-columns:minmax(0,3fr) minmax(0,8fr) }
-.item + .item { margin-top:26px }
-h3 { font-size:1.3rem; line-height:1.3 }
-.item p { color:var(--soft); max-width:62ch }
-.item .where { color:var(--ink) }
+/* CV: education on the left, experience and papers on the right. */
+.cv { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-rows:auto auto 1fr; column-gap:clamp(40px,5.6vw,80px); padding:clamp(24px,3.6vh,48px) var(--side) clamp(48px,6vw,88px) }
+.cv h1 { grid-column:1/-1; font-size:clamp(2.8rem,4.2vw,4.4rem); margin-bottom:clamp(14px,2.2vh,24px) }
+.education { grid-row:2/4 }
+.papers { margin-top:28px }
+.cv h2 { font-size:1.45rem; color:var(--brick); padding-bottom:8px; border-bottom:2px solid var(--brick) }
+.item { padding:12px 0 13px }
+.item + .item { border-top:1px solid var(--rule) }
+h3 { font-size:1.25rem; line-height:1.25 }
+.item p { font-size:1rem; line-height:1.45; margin-top:3px; color:var(--soft) }
+.item .where { display:flex; flex-wrap:wrap; justify-content:space-between; column-gap:20px; color:var(--ink) }
+.where span { color:var(--soft) }
+.education .item { position:relative; padding-left:112px }
+.education b { position:absolute; left:0; top:7px; font-weight:400; font-size:2.1rem; line-height:1; letter-spacing:-.02em; color:var(--sky) }
+.education .long { top:14px; width:104px; font-size:1.1rem; line-height:1.15; letter-spacing:0 }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+.nb { white-space:nowrap }
 
 /* About: the heading sits in the photo's own sky, everything else goes below. */
 .about { padding:clamp(24px,3.6vh,44px) var(--side) clamp(48px,6vw,88px) }
@@ -95,8 +106,12 @@ dd { color:var(--soft) }
   .portrait { align-self:auto; margin:30px 0 4px; aspect-ratio:4/5; object-fit:cover; object-position:50% 0 }
   .work li a { display:block; margin:0 }
   h1 { font-size:clamp(2.6rem,13.4vw,5rem); margin-top:0 }
-  article,.cv section,.story { grid-template-columns:minmax(0,1fr) }
-  article,.cv section { gap:12px; padding:30px 0 }
+  article,.cv,.story { grid-template-columns:minmax(0,1fr) }
+  article { gap:12px; padding:30px 0 }
+  .education { grid-row:auto }
+  .experience { margin-top:28px }
+  .education .item { padding-left:98px }
+  .education .long { width:92px; font-size:1rem }
   .tabs { padding:10px 10px 0 }
   nav { margin:0 }
   nav a { padding:10px clamp(9px,3.4vw,18px) 11px; font-size:clamp(.9rem,4vw,1rem) }
