@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://fbstatsquant.github.io/lean.html">
 <link rel="preload" href="fonts/stix-two-text.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="home.css?v=15">
+<link rel="stylesheet" href="home.css?v=16">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,7 +25,16 @@
 </header>
 <main id="main" class="lean">
   <h1>My work on Lean</h1>
-  <p class="lead">Lean is a programming language for writing math proofs, and the computer checks every single step. You find out fast how much work hides behind the words “it is easy to see.”</p>
+  <div class="opening">
+    <figure>
+      <div class="film">
+        <video src="video/bnp-lean-film.mp4" poster="video/bnp-lean-film.jpg" width="1920" height="1080" controls playsinline preload="none" aria-label="Short film about BNP Lean. It has music and text on screen, and no voice."></video>
+        <button type="button" hidden aria-label="Play the BNP Lean film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button>
+      </div>
+      <figcaption>Each hill is a theorem. About a minute and a half, with music.</figcaption>
+    </figure>
+    <p class="lead">Lean is a programming language for writing math proofs, and the computer checks every single step. You find out fast how much work hides behind the words <span class="nb">“it is easy to see.”</span></p>
+  </div>
 
   <section>
     <h2>BNP Lean <span>to be public soon</span></h2>
@@ -45,29 +54,14 @@
       </div>
     </div>
 
-    <div class="pair">
-      <figure>
-        <!-- The BNP Lean video replaces this drawing when it is ready. -->
-        <div class="hills" role="img" aria-label="Two hills, one for a theorem about wrong models and one for a theorem about log-concave densities. The paths up both hills start from the same lemma.">
-          <svg viewBox="0 0 720 405" aria-hidden="true">
-            <path d="M0 300C70 285 120 120 205 112C290 120 330 262 420 292L420 405L0 405Z" fill="#b9cfe3"/>
-            <path d="M285 310C370 285 430 168 520 160C605 168 640 262 720 288L720 405L285 405Z" fill="#a3bfd9"/>
-            <path d="M0 330C150 296 250 322 360 326C480 330 600 304 720 326L720 405L0 405Z" fill="#8fb0cf"/>
-            <path d="M360 350C330 300 190 318 176 262C166 214 232 200 205 114" class="path"/>
-            <path d="M360 350C392 306 566 322 560 268C555 226 494 214 520 162" class="path"/>
-            <path d="M205 112V74l30 11-30 11M520 160V122l30 11-30 11" class="flag"/>
-            <circle cx="360" cy="350" r="10" fill="#97401f" stroke="#edf3f9" stroke-width="3"/>
-          </svg>
-          <span style="left:28.5%;top:6%">When the model is wrong</span>
-          <span style="left:72.2%;top:18%">Log-concave densities</span>
-          <span style="left:50%;top:90%">The same small fact</span>
-        </div>
-        <figcaption>Each hill is a theorem. Both paths start from the same lemma.</figcaption>
-      </figure>
+    <div class="pair even">
       <div>
         <h3>Prove it once</h3>
         <p>Take the Hellinger distance, a way to measure how far apart two distributions are. Its triangle inequality is a small fact, but proofs about very different problems need it. One is about what happens when your model is wrong. Another is about log-concave densities.</p>
         <p>In the library that fact is proved once, and both of them use it.</p>
+      </div>
+      <div>
+        <h3>Then borrow it</h3>
         <p>You can do the same with your own theorem. Take the proof apart, look up the pieces, copy the closest ones and adapt them. That leaves you more time for the part that’s new.</p>
       </div>
     </div>
@@ -105,5 +99,13 @@
     </div>
   </section>
 </main>
+<script>
+/* One big play button over the still image. Without JavaScript the normal video controls stay. */
+(function () {
+  var film = document.querySelector('.film'), video = film.querySelector('video'), button = film.querySelector('button');
+  video.controls = false; button.hidden = false;
+  button.addEventListener('click', function () { button.hidden = true; video.controls = true; video.focus(); video.play().catch(function () {}); });
+})();
+</script>
 </body>
 </html>
