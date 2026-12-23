@@ -131,7 +131,7 @@ video { display:block; width:100%; height:auto; aspect-ratio:16/9; background:va
 .film button[hidden] { display:none }
 .film button:hover { background:var(--brick) }
 .film button svg { display:block; width:58%; margin:auto; fill:#fff }
-figcaption { margin-top:12px; font-size:1rem; color:var(--soft) }
+figcaption { margin-top:12px; font:400 1.45rem/1.25 var(--serif) }
 .lean section > h3 { margin-top:clamp(36px,4.4vw,60px) }
 .theorems { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:clamp(28px,3.4vw,48px); margin-top:14px }
 .theorems > div,.theorems > div:first-child { padding:14px 0 18px; border-top:1px solid var(--rule) }
