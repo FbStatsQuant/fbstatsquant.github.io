@@ -109,9 +109,8 @@ dd { color:var(--soft) }
 
 /* My work on Lean: BNP Lean first, then the proofs for the two papers. */
 .lean { padding:clamp(28px,4.2vh,56px) var(--side) clamp(56px,7vw,100px) }
-.lean h1 { font-size:clamp(2.8rem,4.6vw,5rem) }
 .lean .lead { font:400 clamp(1.35rem,2vw,1.95rem)/1.32 var(--serif); margin:0 }
-.opening { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:clamp(28px,4vw,56px); align-items:center; margin-top:clamp(20px,3vh,32px) }
+.opening { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:clamp(28px,4vw,56px); align-items:center }
 .lean section { margin-top:clamp(40px,5vw,68px) }
 .lean h2 { font-size:clamp(2rem,3vw,2.8rem); padding-bottom:10px; border-bottom:2px solid var(--brick); margin-bottom:24px }
 .lean h2 span { font:400 1.0625rem/1 "Instrument Sans",system-ui,sans-serif; letter-spacing:0; color:var(--brick); margin-left:.5em }
